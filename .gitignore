@@ -1,0 +1,37 @@
+# Genel
+.DS_Store
+Thumbs.db
+
+# Ortam / gizli dosyalar
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Node / Web
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
